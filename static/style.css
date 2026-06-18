@@ -1,0 +1,258 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+
+    background:
+    linear-gradient(
+    135deg,
+    #0f172a,
+    #1e293b,
+    #2563eb);
+
+    min-height:100vh;
+    color:white;
+}
+
+/* Navbar */
+
+nav{
+
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+
+    padding:20px 8%;
+    background:rgba(255,255,255,0.08);
+
+    backdrop-filter:blur(10px);
+}
+
+.logo{
+
+    font-size:30px;
+    font-weight:bold;
+}
+
+nav ul{
+
+    display:flex;
+    list-style:none;
+}
+
+nav ul li{
+
+    margin-left:25px;
+}
+
+nav ul li a{
+
+    text-decoration:none;
+    color:white;
+    font-weight:bold;
+}
+
+/* Hero */
+
+.hero{
+
+    text-align:center;
+    padding:60px 10%;
+}
+
+.hero h1{
+
+    font-size:42px;
+    margin-bottom:20px;
+}
+
+.hero p{
+
+    font-size:18px;
+    color:#dbeafe;
+}
+
+/* Stats */
+
+.stats{
+
+    display:flex;
+    justify-content:center;
+    gap:25px;
+
+    flex-wrap:wrap;
+
+    margin-bottom:40px;
+}
+
+.stat-card{
+
+    background:white;
+    color:#0f172a;
+
+    width:220px;
+
+    padding:25px;
+
+    border-radius:15px;
+
+    text-align:center;
+
+    box-shadow:
+    0 4px 15px rgba(0,0,0,0.3);
+}
+
+.stat-card h2{
+
+    color:#2563eb;
+    margin-bottom:10px;
+}
+
+/* Cards */
+
+.card{
+
+    width:85%;
+
+    margin:25px auto;
+
+    background:white;
+
+    color:black;
+
+    padding:30px;
+
+    border-radius:20px;
+
+    box-shadow:
+    0 5px 20px rgba(0,0,0,0.3);
+}
+
+.card h2{
+
+    margin-bottom:25px;
+}
+
+/* Inputs */
+
+input,
+textarea{
+
+    width:100%;
+
+    padding:15px;
+
+    border:1px solid #ccc;
+
+    border-radius:10px;
+
+    margin-bottom:20px;
+
+    font-size:16px;
+}
+
+textarea{
+
+    height:140px;
+    resize:none;
+}
+
+/* Buttons */
+
+button{
+
+    background:#2563eb;
+
+    color:white;
+
+    border:none;
+
+    padding:14px 28px;
+
+    border-radius:10px;
+
+    cursor:pointer;
+
+    font-size:16px;
+
+    transition:0.3s;
+}
+
+button:hover{
+
+    background:#1d4ed8;
+    transform:scale(1.05);
+}
+
+/* Result */
+
+.result{
+
+    margin-top:20px;
+
+    padding:15px;
+
+    border-radius:10px;
+
+    background:#dcfce7;
+
+    color:#166534;
+
+    font-weight:bold;
+}
+
+/* Tips */
+
+.tips{
+
+    padding-left:20px;
+}
+
+.tips li{
+
+    margin-bottom:12px;
+    font-size:17px;
+}
+
+/* Footer */
+
+footer{
+
+    text-align:center;
+
+    padding:25px;
+
+    margin-top:40px;
+
+    background:rgba(255,255,255,0.08);
+}
+
+/* Mobile */
+
+@media(max-width:768px){
+
+.hero h1{
+
+    font-size:28px;
+}
+
+nav{
+
+    flex-direction:column;
+}
+
+nav ul{
+
+    margin-top:15px;
+}
+
+.stats{
+
+    flex-direction:column;
+    align-items:center;
+}
+}

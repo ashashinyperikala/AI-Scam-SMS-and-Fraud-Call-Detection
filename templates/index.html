@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CyberShield AI</title>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+
+<body>
+
+    <!-- Navbar -->
+
+    <nav>
+        <div class="logo">
+            <i class="fa-solid fa-shield-halved"></i>
+            CyberShield AI
+        </div>
+
+        <ul>
+            <li><a href="#">Home</a></li>
+            <li><a href="#sms">SMS Detection</a></li>
+            <li><a href="#call">Call Detection</a></li>
+            <li><a href="#tips">Safety Tips</a></li>
+        </ul>
+    </nav>
+
+    <!-- Hero Section -->
+
+    <section class="hero">
+
+        <h1>
+            Machine Learning Powered Scam SMS &
+            Fraud Call Detection System
+        </h1>
+
+        <p>
+            Protect yourself from phishing attacks,
+            scam messages, fake calls and cyber fraud
+            using Artificial Intelligence.
+        </p>
+
+    </section>
+
+    <!-- Statistics -->
+
+    <section class="stats">
+
+        <div class="stat-card">
+            <h2>99%</h2>
+            <p>Detection Accuracy</p>
+        </div>
+
+        <div class="stat-card">
+            <h2>24/7</h2>
+            <p>Cyber Protection</p>
+        </div>
+
+        <div class="stat-card">
+            <h2>AI</h2>
+            <p>Threat Analysis</p>
+        </div>
+
+    </section>
+
+    <!-- SMS Detection -->
+
+    <section class="card" id="sms">
+
+        <h2>
+            📩 Scam SMS Detection
+        </h2>
+
+        <form action="/predict" method="POST">
+
+            <textarea
+                name="sms"
+                placeholder="Enter SMS Message"
+                required>
+            </textarea>
+
+            <button type="submit">
+                Check SMS
+            </button>
+
+        </form>
+
+        {% if sms_result %}
+        <div class="result">
+            {{ sms_result }}
+        </div>
+        {% endif %}
+
+    </section>
+
+    <!-- Call Detection -->
+
+    <section class="card" id="call">
+
+        <h2>
+            📞 Fraud Call Detection
+        </h2>
+
+        <form action="/call" method="POST">
+
+            <input
+                type="text"
+                name="phone"
+                placeholder="Enter Phone Number"
+                required>
+
+            <textarea
+                name="call_message"
+                placeholder="Enter Call Message"
+                required>
+            </textarea>
+
+            <button type="submit">
+                Check Call
+            </button>
+
+        </form>
+
+        {% if call_result %}
+        <div class="result">
+            {{ call_result }}
+        </div>
+        {% endif %}
+
+    </section>
+
+    <!-- Cyber Tips -->
+
+    <section class="card" id="tips">
+
+        <h2>
+            🔐 Cyber Safety Tips
+        </h2>
+
+        <ul class="tips">
+
+            <li>Never share OTP with anyone.</li>
+
+            <li>Do not click suspicious links.</li>
+
+            <li>Verify unknown callers before responding.</li>
+
+            <li>Use strong passwords and enable 2FA.</li>
+
+            <li>Report scam numbers immediately.</li>
+
+        </ul>
+
+    </section>
+
+    <!-- Footer -->
+
+    <footer>
+
+        <p>
+            © 2026 CyberShield AI |
+            Machine Learning Based Scam Detection System
+        </p>
+
+    </footer>
+
+</body>
+</html>
